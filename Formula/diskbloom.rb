@@ -1,14 +1,14 @@
 class Diskbloom < Formula
   desc "Explore disk usage with a zoomable sunburst in your terminal or browser"
   homepage "https://github.com/theolundqvist/diskbloom"
-  version "0.6.0"
+  version "0.7.0"
 
   if OS.mac? && Hardware::CPU.arm?
     url "https://github.com/theolundqvist/diskbloom/releases/download/v#{version}/diskbloom-#{version}-aarch64-apple-darwin.tar.gz"
-    sha256 "f0923d3a07b13b6e194009b35a21ec1a76a53e85bc6ed42d90f37485ae817e14"
+    sha256 "5e95810edabebc5d8b1090774c2d425321cd340639930087c5fa1c8f8ce25670"
   else
-    url "https://github.com/theolundqvist/diskbloom/archive/a6c113e85518e6302c5eff68fe585545014eecd5.tar.gz"
-    sha256 "32fc748be93d9536750aff87b0880b0bad150acf88e695d0d9fb73e383ade5ef"
+    url "https://github.com/theolundqvist/diskbloom/archive/e745dbf7360adc7ca43b0433307498edc27ee99f.tar.gz"
+    sha256 "d3cdca8b8adcfa57bb92dd686aa9e546d3ba2c1a0141992dede985c00649ab48"
     depends_on "rust" => :build
   end
 
